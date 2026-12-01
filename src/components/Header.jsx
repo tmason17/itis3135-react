@@ -20,7 +20,7 @@ export default function Header() { return (
     <nav aria-label="Secondary navigation">
         <a href="https://webpages.charlotte.edu/tmason17/itis3135/hobby/">Hobby</a>
         {" | "}
-        <a href="https://tmason17.github.io/itis3135/stuff/crApPy%20paGe%20%F0%9F%98%82.htm">CRAPPY Page</a>
+        <a href="https://tmason17.github.io/itis3135/stuff/crappy-page.htm">CRAPPY Page</a>
         {" | "}
         <a href="https://webpages.charlotte.edu/tmason17/itis3135/timelessmonkey/">Timeless Money Watches</a>
     </nav>
