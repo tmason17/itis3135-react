@@ -1,78 +1,62 @@
-
-/* General Page Styling */
 body {
-    font-family: Arial, sans-serif;
-    background-color: #FFD84D;
-    color: #810E1E;
+    color: #810e1e;
+    background-color: #ffd84d;
     max-width: 1200px;
     margin: auto;
+    font-family: Arial, sans-serif;
     line-height: 1.5;
 }
 
-/* Headings */
 h1, h2 {
-    font-family: Georgia, serif;
     text-align: center;
+    font-family: Georgia, serif;
 }
 
 h6 {
-    font-family: Georgia, serif;
     text-align: center;
-    font-size: 36px;
     white-space: nowrap;
+    font-family: Georgia, serif;
+    font-size: var(--heading-size, 36px);
 }
 
-/* Header */
 header {
     text-align: center;
 }
 
-/* Navigation */
 nav {
     text-align: center;
     margin: 20px 0;
 }
 
-/* Main Content */
 main {
-    max-width: 900px;
-    width: 100%;
-    margin: 0 auto;
     box-sizing: border-box;
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
 }
 
-/* Center Welcome Paragraph */
-main p {
+main p, .center, figure, figcaption, blockquote {
     text-align: center;
 }
 
-/* Centered Content */
-.center, figure, figcaption, blockquote {
-    text-align: center;
-}
-
-/* Links */
 a, a:link, a:visited {
     color: #654321;
 }
 
 a:hover, a:focus {
-    color: #4A3018;
+    color: #4a3018;
 }
 
-/* Footer */
 footer {
     text-align: center;
     margin-top: 40px;
 }
 
-/* Images */
 img {
     max-width: 100%;
     height: auto;
 }
 
-/* Documentation */
 #main-doc {
     text-align: center;
 }
@@ -81,86 +65,54 @@ img {
     margin: 25px auto;
 }
 
-/* Responsive Layout */
+table {
+    border-collapse: collapse;
+    margin: 0 auto;
+}
+
+th, td {
+    text-align: center;
+    padding: 10px 15px;
+}
+
+main th, main td, main p, h3 {
+    overflow-wrap: break-word;
+}
+
+body.page-introduction {
+    width: 90%;
+    --heading-size: 40px;
+}
+
+body.page-about {
+    color: #c8102e;
+    background-color: #ffd23f;
+    width: 90%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body.page-about a,
+body.page-about a:visited,
+body.page-about a:hover {
+    color: #c8102e;
+}
+
+body.page-about figure {
+    margin-top: 40px;
+}
+
+body.page-about figcaption {
+    font-style: italic;
+}
+
 @media screen and (max-width: 600px) {
     body {
         max-width: 95%;
     }
 }
 
-/* Book Inventory Table */
-table {
-    margin: 0 auto;
-    border-collapse: collapse;
-}
-
-th, td {
-    padding: 10px 15px;
-    text-align: center;
-}
-
-/* Prevent Long Content From Overflowing */
-main th,
-main td,
-main p,
-h3 {
-    overflow-wrap: break-word;
-}
-body.page-introduction {
-        max-width: 1200px;
-        width: 90%;
-        margin: auto;
-    }
-body.page-introduction h6 {
-        font-size: 40px;
-        white-space: nowrap;
-    }
-
-body.page-about {
-            font-family: Arial, Helvetica, sans-serif;
-            background-color: #FFD23F;
-            color: #C8102E;
-            max-width: 1200px;
-            width: 90%;
-            margin: auto;
-        }
-body.page-about h1, body.page-about h2 {
-            font-family: Georgia, serif;
-            text-align: center;
-        }
-body.page-about header {
-            text-align: center;
-        }
-body.page-about nav {
-            text-align: center;
-            margin: 20px 0;
-        }
-body.page-about main {
-            max-width: 900px;
-            margin: 0 auto;
-        }
-body.page-about a, body.page-about a:visited, body.page-about a:hover {
-            color: #C8102E;
-        }
-body.page-about figure {
-            text-align: center;
-            margin-top: 40px;
-        }
-body.page-about img {
-            max-width: 100%;
-            height: auto;
-        }
-body.page-about figcaption {
-            font-style: italic;
-        }
-body.page-about footer {
-            text-align: center;
-            margin-top: 40px;
-        }
 @media (max-width: 600px) {
-body.page-about {
-                width: 95%;
-                margin: auto;
-            }
-        }
-    
+    body.page-about {
+        width: 95%;
+    }
+}
