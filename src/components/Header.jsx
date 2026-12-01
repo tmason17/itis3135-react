@@ -1,4 +1,3 @@
-import { Link } from "react-router-dom";
 export default function Header() { return (
 
 <header>
@@ -7,15 +6,15 @@ export default function Header() { return (
 
     <p><em>No clock. No limits. Just progress.</em></p>
 
-    <nav aria-label="Primary navigation">
-        <Link to="/">Home</Link>
-        {" | "}
-        <Link to="/introduction">Introduction</Link>
-        {" | "}
-        <Link to="/contract">Contract</Link>
-        {" | "}
-        <Link to="/about">About</Link>
-    </nav>
+  <nav aria-label="Primary navigation">
+    <a href="./#/">Home</a>
+    {" | "}
+    <a href="./#/introduction">Introduction</a>
+    {" | "}
+    <a href="./#/contract">Contract</a>
+    {" | "}
+    <a href="./#/about">About</a>
+</nav>
 
     <nav aria-label="Secondary navigation">
         <a href="https://webpages.charlotte.edu/tmason17/itis3135/hobby/">Hobby</a>
