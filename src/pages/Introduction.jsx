@@ -1,0 +1,108 @@
+export default function Introduction() {
+  return (
+    <>
+<main>
+        <h2>Introduction</h2>
+
+        <h6>Tony Mason | Timeless Monkey</h6>
+
+        <figure>
+            <img
+                src={import.meta.env.BASE_URL + "images/me.jpg"}
+                alt="Tony Mason"
+                width="400"
+                height="500"
+             />
+
+            <figcaption>It was only 4 years ago!!</figcaption>
+        </figure>
+
+        <p>
+            My name is Tony, and I am a senior Computer Science major.
+            Along with being a Computer Science major, I joined AFROTC,
+            which is why you will probably see me in uniform in class.
+            I love working out and hanging out with friends, so you might
+            see me around campus.
+        </p>
+
+        <ul>
+            <li>
+                <strong>Personal Background:</strong>
+                I am from Charlotte, NC, born and raised.
+            </li>
+
+            <li>
+                <strong>Professional Background:</strong>
+                I currently work at a YMCA as an afterschool counselor.
+            </li>
+
+            <li>
+                <strong>Academic Background:</strong>
+                Senior Computer Science major, graduating in 2027.
+            </li>
+
+            <li>
+                <strong>Primary Work Computer:</strong>
+                Lenovo laptop, Windows 11, version 10.0.26200 Build 26200.
+            </li>
+
+            <li>
+                <strong>Primary Work Location:</strong>
+                At home.
+            </li>
+
+            <li>
+                <strong>Alternate Computer &amp; Location:</strong>
+                I have a backup laptop and would work at my grandparents'
+                house.
+            </li>
+
+            <li>
+                <strong>Courses I'm Taking, &amp; Why:</strong>
+
+                <ol>
+                    <li>
+                        <strong>AERO4101 - Aerospace Studies:</strong>
+                        Required AFROTC class for my minor and commissioning
+                        as an officer in the military.
+                    </li>
+
+                    <li>
+                        <strong>ITCS4145 - Parallel Programming:</strong>
+                        Required class to graduate and for my concentration
+                        elective.
+                    </li>
+
+                    <li>
+                        <strong>ITIS3135 - Front End Web App Development:</strong>
+                        Elective I chose due to familiarity with HTML.
+                    </li>
+
+                    <li>
+                        <strong>ITCS2610 - Computing Leadership Development:</strong>
+                        Class required to continue my scholarship in school.
+                    </li>
+
+                    <li>
+                        <strong>AERO1100 - Leadership Laboratory:</strong>
+                        A required class for AFROTC.
+                    </li>
+
+                    <li>
+                        <strong>STAT2122 - Intro to Probability and Statistics:</strong>
+                        A required class to graduate.
+                    </li>
+                </ol>
+            </li>
+        </ul>
+
+        <blockquote>
+            “There is no tomorrow!”
+            <br />
+            <em>- Apollo Creed</em>
+        </blockquote>
+
+    </main>
+    </>
+  );
+}
